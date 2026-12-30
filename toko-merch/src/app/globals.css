@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Georgia", serif;
+}
+
+ion-icon {
+    font-size: 24px;
+}
